@@ -1,0 +1,65 @@
+   Compiling libc v0.2.191
+   Compiling generic-array v0.14.7
+   Compiling proc-macro2 v1.0.107
+   Compiling quote v1.0.47
+error: failed to run custom build command for `generic-array v0.14.7`
+
+Caused by:
+  process didn't exit successfully: `/home/hatch/workspace/operation-ix/peer2peer-rs/target/debug/build/generic-array-e1c281c23bd1f564/build-script-build` (signal: 11, SIGSEGV: invalid memory reference)
+warning: build failed, waiting for other jobs to finish...
+error: failed to run custom build command for `quote v1.0.47`
+
+Caused by:
+  process didn't exit successfully: `/home/hatch/workspace/operation-ix/peer2peer-rs/target/debug/build/quote-00dde65f026b170f/build-script-build` (signal: 11, SIGSEGV: invalid memory reference)
+error: failed to run custom build command for `proc-macro2 v1.0.107`
+
+Caused by:
+  process didn't exit successfully: `/home/hatch/workspace/operation-ix/peer2peer-rs/target/debug/build/proc-macro2-8c620669baf7394b/build-script-build` (signal: 11, SIGSEGV: invalid memory reference)
+error: failed to run custom build command for `libc v0.2.191`
+
+Caused by:
+  process didn't exit successfully: `/home/hatch/workspace/operation-ix/peer2peer-rs/target/debug/build/libc-f61333b787d0680a/build-script-build` (signal: 11, SIGSEGV: invalid memory reference)
+=== ATTEMPT 2 ===
+   Compiling libc v0.2.191
+   Compiling generic-array v0.14.7
+   Compiling proc-macro2 v1.0.107
+   Compiling quote v1.0.47
+error: failed to run custom build command for `libc v0.2.191`
+
+Caused by:
+  process didn't exit successfully: `/home/hatch/workspace/operation-ix/peer2peer-rs/target/debug/build/libc-f61333b787d0680a/build-script-build` (signal: 11, SIGSEGV: invalid memory reference)
+warning: build failed, waiting for other jobs to finish...
+error: failed to run custom build command for `quote v1.0.47`
+
+Caused by:
+  process didn't exit successfully: `/home/hatch/workspace/operation-ix/peer2peer-rs/target/debug/build/quote-00dde65f026b170f/build-script-build` (signal: 11, SIGSEGV: invalid memory reference)
+error: failed to run custom build command for `generic-array v0.14.7`
+
+Caused by:
+  process didn't exit successfully: `/home/hatch/workspace/operation-ix/peer2peer-rs/target/debug/build/generic-array-e1c281c23bd1f564/build-script-build` (signal: 11, SIGSEGV: invalid memory reference)
+error: failed to run custom build command for `proc-macro2 v1.0.107`
+
+Caused by:
+  process didn't exit successfully: `/home/hatch/workspace/operation-ix/peer2peer-rs/target/debug/build/proc-macro2-8c620669baf7394b/build-script-build` (signal: 11, SIGSEGV: invalid memory reference)
+=== ATTEMPT 3 ===
+   Compiling libc v0.2.191
+   Compiling generic-array v0.14.7
+   Compiling proc-macro2 v1.0.107
+   Compiling quote v1.0.47
+error: failed to run custom build command for `quote v1.0.47`
+
+Caused by:
+  process didn't exit successfully: `/home/hatch/workspace/operation-ix/peer2peer-rs/target/debug/build/quote-00dde65f026b170f/build-script-build` (signal: 11, SIGSEGV: invalid memory reference)
+warning: build failed, waiting for other jobs to finish...
+error: failed to run custom build command for `libc v0.2.191`
+
+Caused by:
+  process didn't exit successfully: `/home/hatch/workspace/operation-ix/peer2peer-rs/target/debug/build/libc-f61333b787d0680a/build-script-build` (signal: 11, SIGSEGV: invalid memory reference)
+error: failed to run custom build command for `proc-macro2 v1.0.107`
+
+Caused by:
+  process didn't exit successfully: `/home/hatch/workspace/operation-ix/peer2peer-rs/target/debug/build/proc-macro2-8c620669baf7394b/build-script-build` (signal: 11, SIGSEGV: invalid memory reference)
+error: failed to run custom build command for `generic-array v0.14.7`
+
+Caused by:
+  process didn't exit successfully: `/home/hatch/workspace/operation-ix/peer2peer-rs/target/debug/build/generic-array-e1c281c23bd1f564/build-script-build` (signal: 11, SIGSEGV: invalid memory reference)

@@ -1,0 +1,3 @@
+text offset=2 shown=1 scanned=3 truncated=true
+diagnostic code=results_truncated message="3 matches scanned; showing 3-3; the scan stops at 3. Narrow with --path or --language, or raise --limit."
+match path=src/c.ts line=1 snippet=x

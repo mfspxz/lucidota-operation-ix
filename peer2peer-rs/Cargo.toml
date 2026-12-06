@@ -1,0 +1,21 @@
+[workspace]
+members = ["crates/p2p-crypto", "crates/p2p-wire", "crates/p2p-docstore"]
+resolver = "2"
+
+[package]
+name = "p2p-relay-store"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Native Rust port of the Peer2Peer relay store (OPERATION IX, Agent 2): SQLite store-and-forward mailboxes, totals maintained in transaction, F-6 eviction fairness."
+
+[dependencies]
+rusqlite = { version = "0.38", features = ["bundled"] }
+
+[profile.release]
+debug = false
+
+# The bundled SQLite amalgamation at -O3 takes many minutes on the
+# throttled build VM; -O1 for build dependencies only.
+[profile.release.build-override]
+opt-level = 1

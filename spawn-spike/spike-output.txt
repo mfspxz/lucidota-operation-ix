@@ -1,0 +1,93 @@
+===== RUN 1 =====
+== baseline: before any rusqlite open ==
+CASE baseline SPAWN /bin/true -> OK status=exit status: 0
+CASE baseline SPAWN /usr/bin/git -> OK status=exit status: 0
+CASE baseline SPAWN /bin/sh -> OK status=exit status: 0
+== case 1: fresh file DB, WAL, write + read ==
+fresh db rows=2
+CASE after-fresh-wal-open SPAWN /bin/true -> OK status=exit status: 0
+CASE after-fresh-wal-open SPAWN /usr/bin/git -> OK status=exit status: 0
+CASE after-fresh-wal-open SPAWN /bin/sh -> OK status=exit status: 0
+CASE after-fresh-wal-open-thread SPAWN /usr/bin/git -> OK
+== case 2: after drop (latch test, finding says sanction latches) ==
+CASE after-drop SPAWN /bin/true -> OK status=exit status: 0
+CASE after-drop SPAWN /usr/bin/git -> OK status=exit status: 0
+CASE after-drop SPAWN /bin/sh -> OK status=exit status: 0
+CASE after-drop-plus-2s SPAWN /bin/true -> OK status=exit status: 0
+CASE after-drop-plus-2s SPAWN /usr/bin/git -> OK status=exit status: 0
+CASE after-drop-plus-2s SPAWN /bin/sh -> OK status=exit status: 0
+== case 3: in-memory DB ==
+CASE after-inmemory-open SPAWN /bin/true -> OK status=exit status: 0
+CASE after-inmemory-open SPAWN /usr/bin/git -> OK status=exit status: 0
+CASE after-inmemory-open SPAWN /bin/sh -> OK status=exit status: 0
+== case 4: fresh file DB reopened read-only ==
+ro db rows=2
+CASE after-readonly-open SPAWN /bin/true -> OK status=exit status: 0
+CASE after-readonly-open SPAWN /usr/bin/git -> OK status=exit status: 0
+CASE after-readonly-open SPAWN /bin/sh -> OK status=exit status: 0
+== case 5: sustained spawns after all opens ==
+CASE sustained SPAWN /bin/true x50 -> ok=50 fail=0
+SPIKE DONE
+exit=0
+===== RUN 2 =====
+== baseline: before any rusqlite open ==
+CASE baseline SPAWN /bin/true -> OK status=exit status: 0
+CASE baseline SPAWN /usr/bin/git -> OK status=exit status: 0
+CASE baseline SPAWN /bin/sh -> OK status=exit status: 0
+== case 1: fresh file DB, WAL, write + read ==
+fresh db rows=2
+CASE after-fresh-wal-open SPAWN /bin/true -> OK status=exit status: 0
+CASE after-fresh-wal-open SPAWN /usr/bin/git -> OK status=exit status: 0
+CASE after-fresh-wal-open SPAWN /bin/sh -> OK status=exit status: 0
+CASE after-fresh-wal-open-thread SPAWN /usr/bin/git -> OK
+== case 2: after drop (latch test, finding says sanction latches) ==
+CASE after-drop SPAWN /bin/true -> OK status=exit status: 0
+CASE after-drop SPAWN /usr/bin/git -> OK status=exit status: 0
+CASE after-drop SPAWN /bin/sh -> OK status=exit status: 0
+CASE after-drop-plus-2s SPAWN /bin/true -> OK status=exit status: 0
+CASE after-drop-plus-2s SPAWN /usr/bin/git -> OK status=exit status: 0
+CASE after-drop-plus-2s SPAWN /bin/sh -> OK status=exit status: 0
+== case 3: in-memory DB ==
+CASE after-inmemory-open SPAWN /bin/true -> OK status=exit status: 0
+CASE after-inmemory-open SPAWN /usr/bin/git -> OK status=exit status: 0
+CASE after-inmemory-open SPAWN /bin/sh -> OK status=exit status: 0
+== case 4: fresh file DB reopened read-only ==
+ro db rows=2
+CASE after-readonly-open SPAWN /bin/true -> OK status=exit status: 0
+CASE after-readonly-open SPAWN /usr/bin/git -> OK status=exit status: 0
+CASE after-readonly-open SPAWN /bin/sh -> OK status=exit status: 0
+== case 5: sustained spawns after all opens ==
+CASE sustained SPAWN /bin/true x50 -> ok=50 fail=0
+SPIKE DONE
+exit=0
+===== RUN 3 =====
+== baseline: before any rusqlite open ==
+CASE baseline SPAWN /bin/true -> OK status=exit status: 0
+CASE baseline SPAWN /usr/bin/git -> OK status=exit status: 0
+CASE baseline SPAWN /bin/sh -> OK status=exit status: 0
+== case 1: fresh file DB, WAL, write + read ==
+fresh db rows=2
+CASE after-fresh-wal-open SPAWN /bin/true -> OK status=exit status: 0
+CASE after-fresh-wal-open SPAWN /usr/bin/git -> OK status=exit status: 0
+CASE after-fresh-wal-open SPAWN /bin/sh -> OK status=exit status: 0
+CASE after-fresh-wal-open-thread SPAWN /usr/bin/git -> OK
+== case 2: after drop (latch test, finding says sanction latches) ==
+CASE after-drop SPAWN /bin/true -> OK status=exit status: 0
+CASE after-drop SPAWN /usr/bin/git -> OK status=exit status: 0
+CASE after-drop SPAWN /bin/sh -> OK status=exit status: 0
+CASE after-drop-plus-2s SPAWN /bin/true -> OK status=exit status: 0
+CASE after-drop-plus-2s SPAWN /usr/bin/git -> OK status=exit status: 0
+CASE after-drop-plus-2s SPAWN /bin/sh -> OK status=exit status: 0
+== case 3: in-memory DB ==
+CASE after-inmemory-open SPAWN /bin/true -> OK status=exit status: 0
+CASE after-inmemory-open SPAWN /usr/bin/git -> OK status=exit status: 0
+CASE after-inmemory-open SPAWN /bin/sh -> OK status=exit status: 0
+== case 4: fresh file DB reopened read-only ==
+ro db rows=2
+CASE after-readonly-open SPAWN /bin/true -> OK status=exit status: 0
+CASE after-readonly-open SPAWN /usr/bin/git -> OK status=exit status: 0
+CASE after-readonly-open SPAWN /bin/sh -> OK status=exit status: 0
+== case 5: sustained spawns after all opens ==
+CASE sustained SPAWN /bin/true x50 -> ok=50 fail=0
+SPIKE DONE
+exit=0

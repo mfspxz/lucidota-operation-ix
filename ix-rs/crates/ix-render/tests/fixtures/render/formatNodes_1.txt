@@ -1,0 +1,3 @@
+node kind=function id=11111111 name=parseConfig path=src/a.ts lines=10-24
+node kind=decision id=33333333 name="Use YAML" path=src/a.ts
+node kind=file id=55555555 name=b.ts path=src/b.ts

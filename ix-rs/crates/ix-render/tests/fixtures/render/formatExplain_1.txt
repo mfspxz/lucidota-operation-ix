@@ -1,0 +1,12 @@
+  [32mparseConfig(raw: string): Config[39m
+  [2m"Parse it."[22m
+  [2min[22m [36mmodule[39m config
+  [2mfile[22m src/a.ts
+  [2mchunk kind[22m body
+  [2mintroduced rev[22m 4
+  [2mcalled by[22m 2 methods
+  [2mcalls:[22m
+    readFile
+    [2mmystery (unresolved)[22m
+  [2mhistory[22m 5 patches
+  [2m[stale_source][22m Source changed since the last map.

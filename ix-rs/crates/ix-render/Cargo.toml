@@ -1,0 +1,9 @@
+[package]
+name = "ix-render"
+version = "0.1.0"
+description = "OPERATION IX: native Rust port of Ix's compact `--format llm` renderers (ix-cli/src/cli/llm.ts + render/{nodes,edges,text,diff,patches,conflicts}.ts at pinned commit 80c278e1), byte-parity-tested against upstream's render-parity snapshots. Renders ix-parse entities/relationships and the upstream row types to key=value records."
+license.workspace = true
+edition.workspace = true
+
+[dependencies]
+ix-parse = { path = "../ix-parse" }

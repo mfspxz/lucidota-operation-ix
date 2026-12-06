@@ -1,0 +1,2 @@
+text offset=9 shown=0 scanned=3
+diagnostic code=offset_past_end message="3 matches scanned; --offset 9 is past the end."

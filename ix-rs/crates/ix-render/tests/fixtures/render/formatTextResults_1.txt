@@ -1,0 +1,4 @@
+text shown=2 scanned=3 truncated=true
+diagnostic code=results_truncated next_offset=2 message="3 matches scanned; showing 2. next: --offset 2"
+match path=src/a.ts line=3 symbol=main snippet="const x = 1;"
+match path=src/b.ts line=9 snippet=x()

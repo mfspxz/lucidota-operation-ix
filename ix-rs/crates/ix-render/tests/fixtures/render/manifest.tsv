@@ -1,0 +1,29 @@
+fields_1	render parity with the pre-split format.ts (#950) > applies --fields to llm rows exactly as before 1
+fields_2	render parity with the pre-split format.ts (#950) > applies --fields to llm rows exactly as before 2
+formatBugs_1	render parity with the pre-split format.ts (#950) > --format llm > formatBugs 1
+formatBugs_2	render parity with the pre-split format.ts (#950) > --format llm > formatBugs 2
+formatConflicts_1	render parity with the pre-split format.ts (#950) > --format llm > formatConflicts 1
+formatConflicts_2	render parity with the pre-split format.ts (#950) > --format llm > formatConflicts 2
+formatContext_1	render parity with the pre-split format.ts (#950) > --format llm > formatContext 1
+formatDecisions_1	render parity with the pre-split format.ts (#950) > --format llm > formatDecisions 1
+formatDecisions_2	render parity with the pre-split format.ts (#950) > --format llm > formatDecisions 2
+formatDiff_1	render parity with the pre-split format.ts (#950) > --format llm > formatDiff 1
+formatDiff_2	render parity with the pre-split format.ts (#950) > --format llm > formatDiff 2
+formatEdgeResults_1	render parity with the pre-split format.ts (#950) > --format llm > formatEdgeResults 1
+formatEdgeResults_2	render parity with the pre-split format.ts (#950) > --format llm > formatEdgeResults 2
+formatEdgeResults_3	render parity with the pre-split format.ts (#950) > --format llm > formatEdgeResults 3
+formatEdgeResults_4	render parity with the pre-split format.ts (#950) > --format llm > formatEdgeResults 4
+formatExplain_1	render parity with the pre-split format.ts (#950) > --format llm > formatExplain 1
+formatExplain_2	render parity with the pre-split format.ts (#950) > --format llm > formatExplain 2
+formatIntents_1	render parity with the pre-split format.ts (#950) > --format llm > formatIntents 1
+formatIntents_2	render parity with the pre-split format.ts (#950) > --format llm > formatIntents 2
+formatLocateResults_1	render parity with the pre-split format.ts (#950) > --format llm > formatLocateResults 1
+formatLocateResults_2	render parity with the pre-split format.ts (#950) > --format llm > formatLocateResults 2
+formatNodes_1	render parity with the pre-split format.ts (#950) > --format llm > formatNodes 1
+formatNodes_2	render parity with the pre-split format.ts (#950) > --format llm > formatNodes 2
+formatPatches_1	render parity with the pre-split format.ts (#950) > --format llm > formatPatches 1
+formatPatches_2	render parity with the pre-split format.ts (#950) > --format llm > formatPatches 2
+formatTextResults_1	render parity with the pre-split format.ts (#950) > --format llm > formatTextResults 1
+formatTextResults_2	render parity with the pre-split format.ts (#950) > --format llm > formatTextResults 2
+formatTextResults_3	render parity with the pre-split format.ts (#950) > --format llm > formatTextResults 3
+formatTextResults_4	render parity with the pre-split format.ts (#950) > --format llm > formatTextResults 4

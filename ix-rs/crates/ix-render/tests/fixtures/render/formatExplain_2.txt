@@ -1,0 +1,5 @@
+  [36mfunction[39m [1mparseConfig[22m [2m11111111[22m
+  [2mintroduced rev[22m 4
+  [2mcalled by[22m 2 methods
+  [2mcalls[22m 3 methods
+  [2mhistory[22m 5 patches

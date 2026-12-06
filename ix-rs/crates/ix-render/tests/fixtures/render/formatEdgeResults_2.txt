@@ -1,0 +1,2 @@
+callees target=lonely shown=0 total=0 resolved=0
+diagnostic code=no_edges message="No callees edges found."

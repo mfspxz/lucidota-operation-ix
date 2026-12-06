@@ -1,0 +1,31 @@
+   Compiling p2p-relay-store v0.1.0 (/home/hatch/workspace/operation-ix/agent2-store-verify)
+    Finished `release` profile [optimized] target(s) in 53.81s
+     Running unittests src/lib.rs (/home/hatch/workspace/operation-ix/spawn-spike/target/release/deps/p2p_relay_store-26369d48ddc643e0)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/store_core.rs (/home/hatch/workspace/operation-ix/spawn-spike/target/release/deps/store_core-fd2ad2dc9d28ffcd)
+
+running 11 tests
+test ack_only_deletes_own_mailbox ... ok
+test caps_state_roundtrip ... ok
+test deliver_global_step_evicts_largest_source_group ... ok
+test eviction_cascade_order_source_then_recipient_then_global ... ok
+test evict_global_uses_sender_first_then_largest ... ok
+test expire_batch_keeps_totals_exact ... ok
+test pick_source_sender_pays_first_only_when_over_fair_share ... ok
+test oracle_free_undeliverable ... ok
+test file_store_reopens_with_totals_intact ... ok
+test rid_ordering_and_paging ... ok
+test mailbox_cap_evicts_oldest_first ... ok
+
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.21s
+
+   Doc-tests p2p_relay_store
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

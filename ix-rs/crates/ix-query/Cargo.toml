@@ -1,0 +1,15 @@
+[package]
+name = "ix-query"
+version = "0.1.0"
+description = "OPERATION IX — Agent 4 surface prototype: ix-query organelle (codon iq). Read-only structural query ops (context, search, neighbors, impact, read) answering in the upstream Ix llm wire format, over a pluggable graph snapshot. Prototype: the graph is fixture data shaped like the upstream FakeBackend ReadGraph until ix-parse/graph storage land."
+license.workspace = true
+edition.workspace = true
+
+[dependencies]
+organelle-manifest = { path = "../../../../organelles/crates/organelle-manifest" }
+organelle-host = { path = "../../../../organelles/crates/organelle-host" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[dev-dependencies]
+surface-mcp = { path = "../../../../organelles/crates/surface-mcp" }

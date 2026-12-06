@@ -1,0 +1,8 @@
+[package]
+name = "p2p-docstore"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "The shared DocBackend persistence seam of the Peer2Peer trust stores (OPERATION IX, Agent 2 Phase 3a): DocBackend trait, in-memory backend, and FileDocBackend with upstream's cross-process lock protocol reproduced exactly (content-bearing hard-link lock creation with exclusive-copy fallback, 5 s mtime refresh, dead-pid/30 s staleness, serialised breaking). Port of @peer2peer/core docbackend.ts + filebackend.ts; the seam stores and locks only — cryptographic verification belongs to p2p-wire. Zero external dependencies."
+
+[dependencies]

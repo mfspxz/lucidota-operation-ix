@@ -1,0 +1,15 @@
+[package]
+name = "spawn-spike"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+rusqlite = { version = "0.38", features = ["bundled"] }
+
+[profile.release]
+debug = false
+
+# The bundled SQLite amalgamation at -O3 takes many minutes on this
+# throttled VM; -O1 for build dependencies only.
+[profile.release.build-override]
+opt-level = 1

@@ -1,0 +1,12 @@
+[package]
+name = "ixrs"
+version = "0.1.0"
+description = "OPERATION IX — Agent 4 surface prototype: ixrs CLI skeleton. Command registration at parity with the upstream OSS catalog; the five ix-query commands (context, search, neighbors, impact, read) are implemented over the ix-query organelle via organelle-host, every other registered command is explicitly unimplemented (honest not_implemented slug, never fake success)."
+license.workspace = true
+edition.workspace = true
+
+[dependencies]
+ix-query = { path = "../ix-query" }
+organelle-host = { path = "../../../../organelles/crates/organelle-host" }
+organelle-manifest = { path = "../../../../organelles/crates/organelle-manifest" }
+serde_json = "1"

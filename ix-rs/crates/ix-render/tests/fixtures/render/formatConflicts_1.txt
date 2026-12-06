@@ -1,0 +1,2 @@
+conflicts count=1
+conflict reason=contradiction recommendation="pick one" claim_a=claimaaaaaaaaa claim_b=claimbbbbbbbbb

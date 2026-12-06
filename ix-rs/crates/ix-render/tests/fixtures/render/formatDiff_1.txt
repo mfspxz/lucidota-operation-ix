@@ -1,0 +1,5 @@
+diff from=3 to=9 changes=4
+change type=added kind=class name=Foo summary=new
+change type=modified kind=method name=bar
+change type=removed kind=function name=Baz
+change type=added_or_modified name=Qux

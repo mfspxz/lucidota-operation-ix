@@ -1,0 +1,19 @@
+
+running 14 tests
+test child_entry ... ok
+test documents_round_trip_with_modes_and_no_temp_files ... ok
+test killed_holder_lock_has_content_and_breaks_by_dead_pid ... ok
+test identity_docs_put_get_and_index_maintenance ... ok
+test empty_lock_is_judged_by_age_not_broken_young ... ok
+test memory_backend_deep_copies_through_json ... ok
+test stale_lock_from_dead_pid_is_broken_immediately ... ok
+test two_instances_one_directory_replay_admitted_exactly_once ... ok
+test lock_never_observed_empty_under_contention ... ok
+test two_processes_one_directory_replay_admitted_exactly_once ... ok
+test unreadable_lock_is_judged_by_age ... ok
+test live_holder_with_old_looking_lock_is_not_broken ... ok
+test waiters_racing_to_break_a_dead_lock_proceed_one_at_a_time ... ok
+test concurrent_writers_serialize_no_lost_updates ... ok
+
+test result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 6.90s
+

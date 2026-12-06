@@ -1,0 +1,16 @@
+
+[1m[36m--- Ix Context: "config" ---[39m[22m
+[2mSeeds: 2 | Hops: 1 | Rev: 12[22m
+[1m[22m
+[1mClaims:[22m
+  [32m[90%][39m parses yaml
+  [31m[30%][39m unknown
+
+Conflicts (1):
+  [31m[1m![22m[39m r: rec
+
+Decisions (1):
+  [34m*[39m t: why
+
+Intents (1):
+  [35m>[39m s [open]

@@ -1,0 +1,12 @@
+[package]
+name = "circle-compute-rs"
+version = "0.2.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Governor-side core for Circle Compute compatibility (design: operation-ix/circle-compute-design.md). Consent, capability grants, execution leases, dispatch authorization, result verification, Proof Ledger receipt wiring via the pl binary. CPU stub execution adapter only — no GPU backend."
+
+[dependencies]
+# None. Standard library only. The Proof Ledger wiring (phase 2, PC-7)
+# goes through the ledger's own `pl` binary as a subprocess (see
+# src/receipts.rs) — reuse of the shipped tool, no forked crypto, and
+# no dependency surface the governor core does not need.

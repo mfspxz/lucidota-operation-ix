@@ -1,0 +1,11 @@
+[package]
+name = "p2p-wire"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Wire layer of the Peer2Peer v3 protocol (OPERATION IX, Agent 1): self-certifying ids, compact JWS (EdDSA), identity documents and device certificates, envelope seal/open, relay auth, replay protection, invite codes and device linking. Semantic port of @peer2peer/core v3 modules onto p2p-crypto."
+
+[dependencies]
+p2p-crypto = { path = "../p2p-crypto" }
+serde_json = { version = "1.0", features = ["preserve_order"] }
+bip39 = "2.2.2"

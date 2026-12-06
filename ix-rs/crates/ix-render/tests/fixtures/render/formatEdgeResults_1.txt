@@ -1,0 +1,6 @@
+callers target=callee shown=2 total=3 resolved=1 unresolved=1 source=graph+text candidates=1
+candidate n=1 name=callee kind=function path=src/z.ts id=99999999
+diagnostic code=results_truncated next_offset=2 message="3 callers; showing 2. next: ix callers callee --offset 2"
+diagnostic code=text_fallback_used message="Some rows came from text search."
+ref name=caller kind=function path=src/a.ts lines=10-24 site=12 also=14 snippet=callee()
+ref kind=function id=0a0a0a0a resolved=false

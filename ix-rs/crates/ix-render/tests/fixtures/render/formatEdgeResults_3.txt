@@ -1,0 +1,2 @@
+callers target=x offset=7 shown=0 total=3 resolved=0
+diagnostic code=offset_past_end message="3 callers; --offset 7 is past the end."

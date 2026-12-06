@@ -1,0 +1,2 @@
+patch rev=7 id=0123456789ab intent=map ts=2026-01-01T00:00:00Z source=src/a.ts
+patch rev=8 id=fedcba987654 ts=2026-01-02T00:00:00Z

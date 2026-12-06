@@ -1,0 +1,4 @@
+callers target=callee shown=3 total=3 resolved=2 unresolved=1
+ref path=src/a.ts name=caller
+ref
+ref path=src/a.ts name=viaSuper candidate=1 via=Base.run

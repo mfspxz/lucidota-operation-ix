@@ -1,0 +1,2 @@
+  ◐ [2m[investigating] [22m [31mhigh    [39m [2maaaaaaaa[22m  [1mCrash on empty[22m
+  ○ [2m[open]          [22m [31mmedium  [39m [2mdddd[22m  [1mDefaults[22m

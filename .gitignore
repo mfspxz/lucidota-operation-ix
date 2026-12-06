@@ -1,0 +1,8 @@
+target/
+**/target/
+docstore-target/
+ix-upstream/
+ix-surface/
+peer2peer-upstream/
+peer2peer-transport/
+*.out

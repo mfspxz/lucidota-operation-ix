@@ -1,0 +1,13 @@
+[package]
+name = "ix-parse"
+version = "0.1.0"
+description = "OPERATION IX: native Rust port of Ix core-ingestion tree-sitter extraction (queries + parse-level entities/relationships) for Rust, Python, TypeScript."
+license.workspace = true
+edition.workspace = true
+
+[dependencies]
+tree-sitter = "0.25"
+tree-sitter-rust = "0.24"
+tree-sitter-python = "0.23"
+tree-sitter-typescript = "0.23"
+streaming-iterator = "0.1"

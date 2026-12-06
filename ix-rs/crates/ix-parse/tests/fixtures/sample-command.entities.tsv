@@ -1,0 +1,13 @@
+file	sample-command.ts	1	65	-
+interface	CheckResult	14	18	-
+class	CheckStatus	20	20	-
+class	Loader	22	22	-
+function	runChecks	24	30	-
+function	runOne	32	40	-
+function	statusOf	42	46	-
+class	CheckRunner	48	62	-
+method	constructor	51	53	CheckRunner
+method	load	55	57	CheckRunner
+method	describe	59	61	CheckRunner
+module	node:fs	11	11	-
+module	node:path	12	12	-
